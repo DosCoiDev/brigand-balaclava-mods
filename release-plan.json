@@ -1,0 +1,23 @@
+{
+  "tag": "v2026.12.08",
+  "packages": [
+    {
+      "directory": "mods/main",
+      "archive_root": "Brigand_Black_Balaclava_2Hole",
+      "version": "1.1.1",
+      "asset_name": "Brigand_Black_Balaclava_2Hole-v1.1.1.zip"
+    },
+    {
+      "directory": "mods/dlc",
+      "archive_root": "Brigand_Black_Balaclava_2Hole_DLC",
+      "version": "1.2.1",
+      "asset_name": "Brigand_Black_Balaclava_2Hole_DLC-v1.2.1.zip"
+    },
+    {
+      "directory": "mods/panama-oaxaca",
+      "archive_root": "Brigand_Panama_Oaxaca_2Hole",
+      "version": "1.0.1",
+      "asset_name": "Brigand_Panama_Oaxaca_2Hole-v1.0.1.zip"
+    }
+  ]
+}

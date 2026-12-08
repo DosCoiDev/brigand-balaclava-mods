@@ -1,0 +1,9 @@
+# Installation-local data must never be published.
+**/State/
+**/Backups/
+**/Originals/
+**/__pycache__/
+*.pyc
+dist/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,370 @@
+{
+  "id": "Brigand.BlackBalaclava",
+  "version": "1.2.1",
+  "family": "PANAMA",
+  "files": [
+    {
+      "path": "Images/Faces/facePlayer.bmp",
+      "source": "Assets/BRIGAND - PANAMA/Images/Faces/facePlayer.bmp",
+      "original_sha256": "29db435e4b8fdd0545285cc245a2494144148fa18a4b0552f3d40cb9b7845bd6",
+      "mod_sha256": "e45ac33ac4e35d6dbd5800913d8118648a23b2f97d4e8f496312b57ec2124e0a",
+      "bytes": 14094,
+      "size": [
+        60,
+        78
+      ],
+      "payloadSet": "PANAMA"
+    },
+    {
+      "path": "Images/Faces/facePlayer2.bmp",
+      "source": "Assets/DEFAULT/Images/Faces/facePlayer2.bmp",
+      "original_sha256": "13523e4be71774d33add2a51d9fa85f16d9f00cc9c01ad11fddd23b0e28994a1",
+      "mod_sha256": "84d24e2ccf0962af3a0726f08e8fa58dac750a3690ca75eef4c397c73149cd07",
+      "bytes": 14094,
+      "size": [
+        60,
+        78
+      ],
+      "payloadSet": "Core"
+    },
+    {
+      "path": "Images/Faces/facePlayer2C.bmp",
+      "source": "Assets/DEFAULT/Images/Faces/facePlayer2C.bmp",
+      "original_sha256": "3fcd45ef6103f6d2b3d75479d0f1fe634af906321d7343e15d520f50798b6bbf",
+      "mod_sha256": "79babaeb637254c52c2af6cf8c59883d3664803cc676c84b2825982f6f603146",
+      "bytes": 14094,
+      "size": [
+        60,
+        78
+      ],
+      "payloadSet": "Core"
+    },
+    {
+      "path": "Images/Faces/facePlayer2D.bmp",
+      "source": "Assets/DEFAULT/Images/Faces/facePlayer2D.bmp",
+      "original_sha256": "14bb58b7d8b8e2c1fdafb352f9e144a19952fac3da31096e653c324594702dd9",
+      "mod_sha256": "fffa3ceec7c3761f93f573823a5946561c8b73aaa72b3b57065cfe4bfc7425d8",
+      "bytes": 14094,
+      "size": [
+        60,
+        78
+      ],
+      "payloadSet": "Core"
+    },
+    {
+      "path": "Images/Faces/facePlayer2E.bmp",
+      "source": "Assets/DEFAULT/Images/Faces/facePlayer2E.bmp",
+      "original_sha256": "0108336c7790b5eec35b8e9bc19fe7277f43f4c9623b2a1ac75911dd50266c91",
+      "mod_sha256": "542fea2a713903d11aa86ce766f845b77a6206f019285b65529abd5ea7cf75c1",
+      "bytes": 14094,
+      "size": [
+        60,
+        78
+      ],
+      "payloadSet": "Core"
+    },
+    {
+      "path": "Images/Faces/facePlayer3.bmp",
+      "source": "Assets/DEFAULT/Images/Faces/facePlayer3.bmp",
+      "original_sha256": "00d7fbffbd480ad5d9c031ce0bfe6e49f938706fba75cfb54bb71bef955db11c",
+      "mod_sha256": "8e38b02f1a2d81c7562d873db7c150a4dca2ac47295847c17a2c3d006d571271",
+      "bytes": 14094,
+      "size": [
+        60,
+        78
+      ],
+      "payloadSet": "Core"
+    },
+    {
+      "path": "Images/Faces/facePlayer3C.bmp",
+      "source": "Assets/DEFAULT/Images/Faces/facePlayer3C.bmp",
+      "original_sha256": "29091889c1c586933b80823252d021f51125825189a59432139f2be4dd8d8213",
+      "mod_sha256": "242bbe187c73dbb745c9197b1e406307494bd060dcd67c487bdcf58ab4fe06b7",
+      "bytes": 14094,
+      "size": [
+        60,
+        78
+      ],
+      "payloadSet": "Core"
+    },
+    {
+      "path": "Images/Faces/facePlayer3D.bmp",
+      "source": "Assets/DEFAULT/Images/Faces/facePlayer3D.bmp",
+      "original_sha256": "3560d1c2322ef29c6a3daca4a14e694fee70f16d0cfc2c4f185c5ee4bd6b2f50",
+      "mod_sha256": "8daaa678e4709d5e7eb6aecbaa4229d997aa9d9f9b9f8c15429ce643d409f0dd",
+      "bytes": 14094,
+      "size": [
+        60,
+        78
+      ],
+      "payloadSet": "Core"
+    },
+    {
+      "path": "Images/Faces/facePlayer3E.bmp",
+      "source": "Assets/DEFAULT/Images/Faces/facePlayer3E.bmp",
+      "original_sha256": "6ed87efe721ed64f3531022f2114572741b07accecd857bb4d9b3af779526ed8",
+      "mod_sha256": "5c1978db4c1c6c6a11fcc1bb91ff037a4728b13c734e47f088a82f6e4c7e7d2c",
+      "bytes": 14094,
+      "size": [
+        60,
+        78
+      ],
+      "payloadSet": "Core"
+    },
+    {
+      "path": "Images/Faces/facePlayerB.bmp",
+      "source": "Assets/BRIGAND - PANAMA/Images/Faces/facePlayerB.bmp",
+      "original_sha256": "78e7d8943e3adb5134bb698d0f969100af28f65f73b8ce2557ea5bc3197d56eb",
+      "mod_sha256": "3c3ebc2a0e54724412489f071972f05239c39e694b2cc0ec412cc44ade26af0a",
+      "bytes": 14094,
+      "size": [
+        60,
+        78
+      ],
+      "payloadSet": "PANAMA"
+    },
+    {
+      "path": "Images/Faces/facePlayerC.bmp",
+      "source": "Assets/BRIGAND - PANAMA/Images/Faces/facePlayerC.bmp",
+      "original_sha256": "f51144f93202ea7385a0f28d8392748f30a25a12f885f7bf76741261f8734f11",
+      "mod_sha256": "d1ce8431a1f2499a0042b8e7203b195ee3ea08cee1a8da54490f335c1e7c1fb0",
+      "bytes": 14094,
+      "size": [
+        60,
+        78
+      ],
+      "payloadSet": "PANAMA"
+    },
+    {
+      "path": "Images/Faces/facePlayerD.bmp",
+      "source": "Assets/BRIGAND - PANAMA/Images/Faces/facePlayerD.bmp",
+      "original_sha256": "52764dcf78f9c44a8ae1b8c0b3345bc87746dc9ed5d7b169d2aaf9d746fd18f7",
+      "mod_sha256": "a06ed927efcfbb801da0fc87d2e2c1fc9778b874571435f8996a6751f8fcc387",
+      "bytes": 14094,
+      "size": [
+        60,
+        78
+      ],
+      "payloadSet": "PANAMA"
+    },
+    {
+      "path": "Images/Faces/facePlayerE.bmp",
+      "source": "Assets/BRIGAND - PANAMA/Images/Faces/facePlayerE.bmp",
+      "original_sha256": "91292147f22c73bc2812987c6aa0f58db35502dcf44e52b8dc7abda96bd80957",
+      "mod_sha256": "b3f3650d83d507f67bfc452d61bcd2251b954934ed157f1f9680c5e8e4953d6d",
+      "bytes": 14094,
+      "size": [
+        60,
+        78
+      ],
+      "payloadSet": "PANAMA"
+    },
+    {
+      "path": "Images/Faces/facePlayerF.bmp",
+      "source": "Assets/BRIGAND - PANAMA/Images/Faces/facePlayerF.bmp",
+      "original_sha256": "6e269a0a3c2ee9291027cbc5bb9d00fe2d23546a4fd54a548466cf98bcc542bd",
+      "mod_sha256": "14597ce250c010910233e7d08998b2d13d11465f545c20f4ced8b89ff0bd947c",
+      "bytes": 14096,
+      "size": [
+        60,
+        78
+      ],
+      "payloadSet": "PANAMA"
+    },
+    {
+      "path": "Images/Textures/player.dds",
+      "source": "Assets/BRIGAND - PANAMA/Images/Textures/player.dds",
+      "original_sha256": "3368face8abf2379534d830e83720d656aebb47d0bc8de94434deba63c1fc25b",
+      "mod_sha256": "0941e9aa5c48fb433d6002fe5c7f0c28b8a4e494a2aa169f2e27753673277c2a",
+      "bytes": 174904,
+      "size": [
+        512,
+        512
+      ],
+      "payloadSet": "PANAMA",
+      "format": "DXT1",
+      "mipmaps": 10,
+      "header_identical": true
+    },
+    {
+      "path": "Images/Textures/player2.dds",
+      "source": "Assets/BRIGAND - PANAMA/Images/Textures/player2.dds",
+      "original_sha256": "6c0abcc8332d78ccedc6e76d83dd3fb5555d0dc00120ffb431c390cb4b729fc3",
+      "mod_sha256": "0941e9aa5c48fb433d6002fe5c7f0c28b8a4e494a2aa169f2e27753673277c2a",
+      "bytes": 174904,
+      "size": [
+        512,
+        512
+      ],
+      "payloadSet": "PANAMA",
+      "format": "DXT1",
+      "mipmaps": 10,
+      "header_identical": true
+    },
+    {
+      "path": "Images/Textures/player2C.dds",
+      "source": "Assets/BRIGAND - PANAMA/Images/Textures/player2C.dds",
+      "original_sha256": "4af14cb21076de25b54fa5dd7e37d5532c98fa8f3e51409d7cd646f287bc8c9a",
+      "mod_sha256": "0d5e139db40ebbc6a468a28458847ed8d3a0444ee4e7d1f0fb3af8933b451331",
+      "bytes": 174904,
+      "size": [
+        512,
+        512
+      ],
+      "payloadSet": "PANAMA",
+      "format": "DXT1",
+      "mipmaps": 10,
+      "header_identical": true
+    },
+    {
+      "path": "Images/Textures/player2D.dds",
+      "source": "Assets/BRIGAND - PANAMA/Images/Textures/player2D.dds",
+      "original_sha256": "96b359ac50b692daeba7641a8b107625d3449cdbec42e3cf3810f3efc9bb4f5f",
+      "mod_sha256": "5a78dbae714525cc9b14f339aa880b29d071498f21e9f50e508a6bb7ee348a2c",
+      "bytes": 174904,
+      "size": [
+        512,
+        512
+      ],
+      "payloadSet": "PANAMA",
+      "format": "DXT1",
+      "mipmaps": 10,
+      "header_identical": true
+    },
+    {
+      "path": "Images/Textures/player2E.dds",
+      "source": "Assets/BRIGAND - PANAMA/Images/Textures/player2E.dds",
+      "original_sha256": "fb6f49aff05daff85ec56a9485045bed789d0cc26eb8b3d5ea703d38c1a01f9b",
+      "mod_sha256": "fa6b6d473eeaa9daa89f4bb4bfa1bc5365630c6267db877090ea015feaedc076",
+      "bytes": 174904,
+      "size": [
+        512,
+        512
+      ],
+      "payloadSet": "PANAMA",
+      "format": "DXT1",
+      "mipmaps": 10,
+      "header_identical": true
+    },
+    {
+      "path": "Images/Textures/player3.dds",
+      "source": "Assets/DEFAULT/Images/Textures/player3.dds",
+      "original_sha256": "8402590559d163b967b38056b8b67189f9f4ca7794c9e148a54f2160d3b0f91f",
+      "mod_sha256": "4a5f5e986b33efee438898db7a825ea6c100158f363686bb33659f73f57b7165",
+      "bytes": 174904,
+      "size": [
+        512,
+        512
+      ],
+      "format": "DXT1",
+      "mipmaps": 10,
+      "header_identical": true,
+      "payloadSet": "Core"
+    },
+    {
+      "path": "Images/Textures/player3C.dds",
+      "source": "Assets/DEFAULT/Images/Textures/player3C.dds",
+      "original_sha256": "d2a9b0837f1db92ebcbb408e56e9ec99134b487bd9247061eaa921b327678abb",
+      "mod_sha256": "3b2e5d537b8d944747f8b25361b39a98b1da33ee6582cfc47efda3231b321d24",
+      "bytes": 174904,
+      "size": [
+        512,
+        512
+      ],
+      "format": "DXT1",
+      "mipmaps": 10,
+      "header_identical": true,
+      "payloadSet": "Core"
+    },
+    {
+      "path": "Images/Textures/player3D.dds",
+      "source": "Assets/DEFAULT/Images/Textures/player3D.dds",
+      "original_sha256": "b45f7bfafacc6009faa845de91ba1225208d4e484fe8e288a4eb87623898589c",
+      "mod_sha256": "2ca6e3e0f308696553a40b867aa56dee35b776d9ff6a4ba7c936be6c98472f34",
+      "bytes": 174904,
+      "size": [
+        512,
+        512
+      ],
+      "format": "DXT1",
+      "mipmaps": 10,
+      "header_identical": true,
+      "payloadSet": "Core"
+    },
+    {
+      "path": "Images/Textures/player3E.dds",
+      "source": "Assets/DEFAULT/Images/Textures/player3E.dds",
+      "original_sha256": "d33e7cb27a9587aaff8729bfe86a871c5a66dc8697fc70789fe67c5b3a2d6153",
+      "mod_sha256": "6d4905d8d9a6ddcac8a963b6394a9a2a4560ff6d7c9e533f8bb087358b6bccad",
+      "bytes": 174904,
+      "size": [
+        512,
+        512
+      ],
+      "format": "DXT1",
+      "mipmaps": 10,
+      "header_identical": true,
+      "payloadSet": "Core"
+    },
+    {
+      "path": "Images/Textures/playerB.dds",
+      "source": "Assets/BRIGAND - PANAMA/Images/Textures/playerB.dds",
+      "original_sha256": "8cb96edd322a865c54fdf9c209553b2ff3ae11d137e630cc8ba700e53c7730ad",
+      "mod_sha256": "0cd1be0ce3022d937f92d20d129d355b1a4722d52ffd8043f135ce2126f7b2bf",
+      "bytes": 174904,
+      "size": [
+        512,
+        512
+      ],
+      "payloadSet": "PANAMA",
+      "format": "DXT1",
+      "mipmaps": 10,
+      "header_identical": true
+    },
+    {
+      "path": "Images/Textures/playerC.dds",
+      "source": "Assets/BRIGAND - PANAMA/Images/Textures/playerC.dds",
+      "original_sha256": "cf6c8cc1f30950ab262d9c941fb525d4ecfd19d3ddf9610b37e79e81edd77381",
+      "mod_sha256": "0d5e139db40ebbc6a468a28458847ed8d3a0444ee4e7d1f0fb3af8933b451331",
+      "bytes": 174904,
+      "size": [
+        512,
+        512
+      ],
+      "payloadSet": "PANAMA",
+      "format": "DXT1",
+      "mipmaps": 10,
+      "header_identical": true
+    },
+    {
+      "path": "Images/Textures/playerD.dds",
+      "source": "Assets/BRIGAND - PANAMA/Images/Textures/playerD.dds",
+      "original_sha256": "ba15601813f9a81069d23c9d9505af8a79d7c80151bfd66450b849e64a36b795",
+      "mod_sha256": "5a78dbae714525cc9b14f339aa880b29d071498f21e9f50e508a6bb7ee348a2c",
+      "bytes": 174904,
+      "size": [
+        512,
+        512
+      ],
+      "payloadSet": "PANAMA",
+      "format": "DXT1",
+      "mipmaps": 10,
+      "header_identical": true
+    },
+    {
+      "path": "Images/Textures/playerE.dds",
+      "source": "Assets/BRIGAND - PANAMA/Images/Textures/playerE.dds",
+      "original_sha256": "f0a03cd54aa29765de5e4d235a99983ae5e9fcd8690960454d10ae1dec31a89a",
+      "mod_sha256": "fa6b6d473eeaa9daa89f4bb4bfa1bc5365630c6267db877090ea015feaedc076",
+      "bytes": 174904,
+      "size": [
+        512,
+        512
+      ],
+      "payloadSet": "PANAMA",
+      "format": "DXT1",
+      "mipmaps": 10,
+      "header_identical": true
+    }
+  ]
+}

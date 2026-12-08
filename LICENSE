@@ -1,0 +1,14 @@
+License scopes
+
+Management scripts, tests, release tooling and original documentation:
+MIT License; see mods/main/LICENSE_CODE.txt.
+
+Game-derived textures, portraits, preview imagery, and modified versions of
+those assets remain their original authors' property and are distributed
+under the official Brigand Modding License, reproduced in
+docs/GAME_MODDING_LICENSE.txt. They are not relicensed under MIT.
+
+Official game store:
+https://store.steampowered.com/app/652410/Brigand_Oaxaca/
+
+No game executable is included.

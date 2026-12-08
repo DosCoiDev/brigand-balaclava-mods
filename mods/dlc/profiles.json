@@ -1,0 +1,77 @@
+{
+  "version": "1.2.1",
+  "profiles": {
+    "BRIGAND - BATTLES (CN)": {
+      "family": "BATTLES",
+      "isDLC": true
+    },
+    "BRIGAND - BATTLES": {
+      "family": "BATTLES",
+      "isDLC": true
+    },
+    "BRIGAND - FORTRESS (CN)": {
+      "family": "BATTLES",
+      "isDLC": true
+    },
+    "BRIGAND - FORTRESS (RU)": {
+      "family": "Core",
+      "isDLC": true
+    },
+    "BRIGAND - FORTRESS": {
+      "family": "BATTLES",
+      "isDLC": true
+    },
+    "BRIGAND - NIGHTMARE (CN)": {
+      "family": "NIGHTMARE",
+      "isDLC": true
+    },
+    "BRIGAND - NIGHTMARE (ES)": {
+      "family": "NIGHTMARE",
+      "isDLC": true
+    },
+    "BRIGAND - NIGHTMARE": {
+      "family": "NIGHTMARE",
+      "isDLC": true
+    },
+    "BRIGAND - OAXACA (CN)": {
+      "family": "Core",
+      "isDLC": false
+    },
+    "BRIGAND - OAXACA (RU)": {
+      "family": "Core",
+      "isDLC": false
+    },
+    "BRIGAND - OAXACA": {
+      "family": "Core",
+      "isDLC": false
+    },
+    "BRIGAND - PANAMA (CN)": {
+      "family": "PANAMA",
+      "isDLC": true
+    },
+    "BRIGAND - PANAMA": {
+      "family": "PANAMA",
+      "isDLC": true
+    },
+    "BRIGAND - PANZY": {
+      "family": "Core",
+      "isDLC": true
+    },
+    "BRIGAND - SQUIRREL (CN)": {
+      "family": "Core",
+      "isDLC": true
+    },
+    "BRIGAND - SQUIRREL": {
+      "family": "Core",
+      "isDLC": true
+    },
+    "MOD TUTOR (RU)": {
+      "family": "Core",
+      "isDLC": true
+    },
+    "MOD TUTOR": {
+      "family": "Core",
+      "isDLC": true
+    }
+  }
+}

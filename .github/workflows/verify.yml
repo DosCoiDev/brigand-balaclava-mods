@@ -1,0 +1,21 @@
+name: Verify mods
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  windows-powershell:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Installation, restoration and recovery regression tests
+        shell: powershell
+        run: .\tests\smoke.ps1
+      - name: Build and audit all three archives
+        shell: powershell
+        run: python .\scripts\build_release.py --out dist
