@@ -1,6 +1,22 @@
-# Brigand: Oaxaca バラクラバMOD 3種
+# Brigand: Oaxaca — Two-Hole Balaclava Mods / バラクラバMOD 3種
 
 [English](README.en.md) · [ダウンロード（Releases）](https://github.com/DosCoiDev/brigand-balaclava-mods/releases/latest) · [導入・削除](docs/INSTALL_JA.md) · [困ったとき](docs/TROUBLESHOOTING_JA.md)
+
+## English overview
+
+Unofficial cosmetic mods for **Brigand: Oaxaca** that replace the original three-hole balaclava with a two-hole design, covering the mouth while retaining both eye openings. Gameplay, equipment stats, unlock conditions, models, executables and BSL scripts remain unchanged.
+
+- **Main:** two-hole balaclava for the Oaxaca protagonist.
+- **DLC:** two-hole designs that preserve each DLC protagonist and outfit.
+- **Panama-to-Oaxaca (optional):** gives the Panama protagonist the Oaxaca appearance; English and Chinese Panama only.
+
+**[Download the mod ZIPs](https://github.com/DosCoiDev/brigand-balaclava-mods/releases/latest)** · **[English README and installation instructions](README.en.md)**
+
+Built against Steam 18.9B (Build 27019873). Asset, restoration and conflict-handling checks have been performed; full in-game outfit and playthrough testing is not complete.
+
+If you also use the [Japanese Translation Mod](https://github.com/DosCoiDev/brigand-oaxaca-japanese-mod), install the balaclava mods first, then the translation mod.
+
+---
 
 口をニット生地で覆い、目の2穴だけを残す、非公式の画像差し替えMODです。ゲームシステム、装備性能、衣装の入手条件、モデル、EXE、BSL、セーブ、日本語化データは変更しません。
 
